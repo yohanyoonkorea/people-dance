@@ -48,6 +48,13 @@
   .mbot button, .mbot a { flex:1; text-align:center; padding:11px; border-radius:10px; border:1px solid var(--line); background:var(--card);
           color:var(--text); font:inherit; font-size:14px; text-decoration:none; cursor:pointer; }
   .mbot a { border-color:rgba(212,175,55,.5); color:var(--gold2); }
+  /* 휴대폰: 드라이브 툴바가 잘리지 않게 플레이어를 화면 폭·남는 높이에 꽉 채움 */
+  @media (max-width: 600px) {
+    .modal { padding:0; justify-content:flex-start; height:100vh; height:100dvh; }
+    .mtop { max-width:none; padding:10px 12px 8px; margin:0; }
+    .frame { max-width:none; width:100%; flex:1; min-height:0; aspect-ratio:auto; max-height:none; border-radius:0; }
+    .mbot { max-width:none; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); margin:0; }
+  }
 </style>
 </head>
 <body>
